@@ -703,7 +703,7 @@ elif page == menu_2:
                             notice_lines.append(f"[오늘 2등] {t2_name}팀: {', '.join(t2_players)} -> 각 2,000원")
                             
                     notice_lines.append("\n위 명단에 해당하시는 분들은 아래 계좌로 입금 부탁드립니다.")
-                    notice_lines.append("[계좌번호] 카카오뱅크 79421977437 최홍찬")
+                    notice_lines.append("[계좌번호] 카카오뱅크 79423487670 김우")
                     
                     st.session_state.settlement_katalk_text = "\n".join(notice_lines)
                     
